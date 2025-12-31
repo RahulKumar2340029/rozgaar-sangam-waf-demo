@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rozgaar Sangam Portal - Login</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-gray-50 min-h-screen">
+    <!-- Header -->
+    <header class="bg-white shadow-sm">
+        <div class="container mx-auto px-4 py-4 flex items-center justify-between">
+            <div class="flex items-center space-x-3">
+                <div class="bg-blue-600 text-white w-12 h-12 rounded-lg flex items-center justify-center">
+                    <i class="fas fa-briefcase text-xl"></i>
+                </div>
+                <div>
+                    <h1 class="text-xl font-bold text-gray-800">Rozgaar Sangam Portal</h1>
+                    <p class="text-sm text-gray-600">Connecting Job Seekers and Employers Securely</p>
+                </div>
+            </div>
+            <div class="flex items-center space-x-2 text-blue-600">
+                <i class="fas fa-shield-alt"></i>
+                <span class="text-sm font-medium">Secure Access</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 py-12 flex items-center justify-center">
+        <div class="bg-white rounded-lg shadow-lg w-full max-w-md overflow-hidden">
+            <!-- Login Header -->
+            <div class="bg-blue-600 text-white text-center py-8">
+                <div class="bg-white w-16 h-16 rounded-full mx-auto mb-4 flex items-center justify-center">
+                    <i class="fas fa-users text-blue-600 text-2xl"></i>
+                </div>
+                <h2 class="text-2xl font-bold mb-1">Portal Login</h2>
+                <p class="text-blue-100 text-sm">Enter your credentials to access the dashboard</p>
+            </div>
+
+            <!-- Login Form -->
+            <div class="p-8">
+                <form id="loginForm">
+                    <!-- Email Field -->
+                    <div class="mb-5">
+                        <label class="block text-gray-700 text-sm font-medium mb-2">
+                            Email Address <span class="text-red-500">*</span>
+                        </label>
+                        <div class="relative">
+                            <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+                                <i class="fas fa-envelope text-gray-400"></i>
+                            </div>
+                            <input 
+                                type="email" 
+                                id="email"
+                                class="w-full pl-10 pr-4 py-2.5 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none transition"
+                                placeholder="your.email@example.com"
+                                required
+                            >
+                        </div>
+                    </div>
+
+                    <!-- Password Field -->
+                    <div class="mb-4">
+                        <label class="block text-gray-700 text-sm font-medium mb-2">
+                            Password <span class="text-red-500">*</span>
+                        </label>
+                        <div class="relative">
+                            <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+                                <i class="fas fa-lock text-gray-400"></i>
+                            </div>
+                            <input 
+                                type="password" 
+                                id="password"
+                                class="w-full pl-10 pr-4 py-2.5 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none transition"
+                                placeholder="Enter your password"
+                                required
+                            >
+                        </div>
+                    </div>
+
+                    <!-- Remember Me & Forgot Password -->
+                    <div class="flex items-center justify-between mb-6">
+                        <label class="flex items-center">
+                            <input type="checkbox" class="w-4 h-4 text-blue-600 border-gray-300 rounded focus:ring-blue-500">
+                            <span class="ml-2 text-sm text-gray-600">Remember me</span>
+                        </label>
+                        <a href="#" class="text-sm text-blue-600 hover:text-blue-700 font-medium">Forgot password?</a>
+                    </div>
+
+                    <!-- Sign In Button -->
+                    <button 
+                        type="submit"
+                        class="w-full bg-blue-600 text-white py-3 rounded-lg font-medium hover:bg-blue-700 transition duration-200 flex items-center justify-center space-x-2"
+                    >
+                        <span>Sign In</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+
+                    <!-- Security Notice -->
+                    <div class="mt-6 bg-blue-50 border border-blue-200 rounded-lg p-4 flex items-start space-x-3">
+                        <i class="fas fa-info-circle text-blue-600 mt-0.5"></i>
+                        <p class="text-sm text-gray-700">
+                            This portal is protected by a <span class="font-semibold">Web Application Firewall (WAF)</span> to prevent malicious access and ensure secure authentication.
+                        </p>
+                    </div>
+
+                    <!-- Register Link -->
+                    <div class="mt-6 text-center">
+                        <span class="text-sm text-gray-600">Don't have an account? </span>
+                        <a href="#" class="text-sm text-blue-600 hover:text-blue-700 font-medium">Register here</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="text-center py-8">
+        <p class="text-sm text-gray-600 mb-2">Need assistance? <a href="#" class="text-blue-600 hover:text-blue-700 font-medium">Contact Support</a></p>
+        <p class="text-sm text-gray-500 mb-3">© 2024 Rozgaar Sangam Portal. All rights reserved.</p>
+        <div class="flex items-center justify-center space-x-4 text-sm text-gray-500">
+            <a href="#" class="hover:text-blue-600">Privacy Policy</a>
+            <span>|</span>
+            <a href="#" class="hover:text-blue-600">Terms of Service</a>
+            <span>|</span>
+            <a href="#" class="hover:text-blue-600">Help Center</a>
+        </div>
+    </footer>
+
+    <script>
+        // Form submission handler
+        document.getElementById('loginForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const email = document.getElementById('email').value;
+            const password = document.getElementById('password').value;
+            
+            // Basic validation
+            if (!email || !password) {
+                alert('Please fill in all required fields');
+                return;
+            }
+            
+            // Email validation
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!emailRegex.test(email)) {
+                alert('Please enter a valid email address');
+                return;
+            }
+            
+            // Simulate login process
+            console.log('Login attempt:', { email, password: '***' });
+            alert('Login functionality would be implemented here.\n\nEmail: ' + email);
+            
+            // In a real application, you would send credentials to a server
+            // Example:
+            // fetch('/api/login', {
+            //     method: 'POST',
+            //     headers: { 'Content-Type': 'application/json' },
+            //     body: JSON.stringify({ email, password })
+            // })
+        });
+
+        // Password visibility toggle (optional enhancement)
+        const passwordInput = document.getElementById('password');
+        passwordInput.parentElement.innerHTML += `
+            <button type="button" onclick="togglePassword()" class="absolute inset-y-0 right-0 pr-3 flex items-center">
+                <i id="eyeIcon" class="fas fa-eye text-gray-400 hover:text-gray-600"></i>
+            </button>
+        `;
+
+        function togglePassword() {
+            const passwordInput = document.getElementById('password');
+            const eyeIcon = document.getElementById('eyeIcon');
+            
+            if (passwordInput.type === 'password') {
+                passwordInput.type = 'text';
+                eyeIcon.classList.remove('fa-eye');
+                eyeIcon.classList.add('fa-eye-slash');
+            } else {
+                passwordInput.type = 'password';
+                eyeIcon.classList.remove('fa-eye-slash');
+                eyeIcon.classList.add('fa-eye');
+            }
+        }
+    </script>
+</body>
+</html>
